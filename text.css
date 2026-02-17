@@ -1,0 +1,539 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  position: fixed;
+}
+section {
+  height: calc(100%-120px);
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  height: 120px;
+  border: 1px solid red;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+}
+.header a {
+  text-decoration: none;
+  font-size: 30px;
+  color: black;
+}
+.first {
+  margin-top: 80px;
+  font-size: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.first h1 {
+  font-weight: 300;
+  color: #595959;
+}
+.first h2 {
+  color: #ffd700;
+  margin-top: -60px;
+  margin-right: 26%;
+}
+.first h1 span {
+  color: #82c600;
+}
+.second {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+.second h2 {
+  font-size: 40px;
+  font-weight: 300;
+}
+.second h2 span {
+  color: #82c600;
+}
+.third {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 100;
+  font-size: 25px;
+  position: relative;
+  margin-bottom: 5%;
+}
+.left {
+  padding-left: 23%;
+  width: 50%;
+}
+.right {
+  width: 50%;
+}
+.left h2 {
+  font-weight: 300;
+}
+.left span {
+  color: #82c600;
+  font-weight: 900;
+}
+.right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-right: 5%;
+  
+}
+.right h2 {
+  font-weight: 300;
+}
+.fourth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button {
+  font-size: 30px;
+  padding: 10px;
+  background-color: #82c600;
+  color: aliceblue;
+  border: none;
+  border-radius: 5px;
+}
+.other {
+  padding-right: 40%;
+}
+.fifth {
+  margin: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.up {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+.down {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+.secondsec {
+  background-color: #f1fafa;
+  height: 400px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.sndrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+.firststrow h1 {
+  font-size: 40px;
+  padding-top: 10px;
+}
+.trdrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+.profetional_course {
+  margin: 10vh;
+  font-size: 40px;
+  padding-left: 30vw;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 7vw;
+  gap: 2vw;
+}
+.card {
+  width: 42vw;
+  height: 50vh;
+  border: 1px solid black;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  gap: 2vw;
+}
+.cardleft {
+  display: flex;
+  flex-direction: column;
+  gap: 10vh;
+  width: 50%;
+}
+.cardleft img {
+  border-radius: 10px;
+}
+.cardright {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  padding-top: 10px;
+  padding-right: 2vw;
+}
+.cardright h2 {
+  font-weight: 900;
+}
+.five-star {
+  height: 10px;
+  margin: 20px 0px;
+}
+.duration {
+  margin-top: 10px;
+  font-weight: 400;
+}
+.certification{
+    margin-top: 20px;
+    font-weight: 400;
+    
+}
+.parent-apply{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.apply{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 25vh;
+  width: 80vw;
+  background-color: #82c600;
+  margin-top: 28vh;
+  border-radius: 5px;
+  margin-bottom: 20vh;
+}
+.apply h1{
+  font-size: 4.5vh;
+}
+.apply button{
+  background-color: black;
+  color: white;
+  padding: 2vh 5vh;
+}
+.award-winning{
+  display: flex;
+  height: 796px;
+  width: 100vw;
+  border: 1px solid red;
+}
+.award-winning .left{
+  display: flex;
+  flex-direction: column;
+  width: 50vw;
+  border: 1px solid  yellow;
+  padding-left: 10vw;
+}
+.award-winning .right{
+  width: 50vw;
+  border: 1px solid blue;
+}
+.award-winning .left h1{
+  font-size: 5vh;
+}
+.left h3{
+  font-size: 3vh;
+  margin-top: 5vh;
+  font-weight: 300;
+  line-height: 4vh;
+}
+.left h3 span{
+  color: black;
+  font-weight: 900;
+}
+
+ .award-winning .right .upimg{
+  border-radius: 20px;
+  margin-bottom: 20vh;
+  height: 63vh;
+  width: 30vw;
+  border:1px solid red;
+  background-image: url("./picture/upimage.avif");
+  background-size: cover;
+}
+.award-winning .right .downimg{
+  height: 30vh;
+border: 1px solid red;
+}
+.button-div{
+  margin: 18vh;
+  
+}
+.button-div button{
+  padding: 2vh 2vw;
+  border-radius: 5px;
+  margin-left: 2vw;
+}
+.positive-fitback{
+  display:flex;
+  justify-content: center;
+}
+
+.fitback{
+  align-items: center;
+  height: 40vh;
+  background-color: #82c600;
+  width: 78vw;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+.recognized{
+  height: 90vh;
+  border: 1px solid green;
+  margin-top: 15vh;
+  display: flex;
+}
+.left-recognized{
+  height: 100%;
+  width: 50vw;
+  border: 1px solid red;
+  padding-left: 10vw;
+  font-size: 2.5vh;
+  padding-right: 10vw;
+  
+}
+.left-recognized h1{
+  font-weight: 500;
+  margin-bottom: 5vh;
+}
+.left-recognized h2{
+  font-weight: 300;
+  line-height: 4vh;
+  font-size: 3vh;
+  
+}
+.left-recognized h2 span{
+  font-weight: 900;
+}
+.down-div{
+  margin-top: 10vh;
+ 
+}
+.down-div h2{
+   line-height: 5vh;
+}
+.right-recognized{
+  display: flex;
+  flex-direction: column;
+}
+.right-recognized .first-img{
+  height: 40vh;
+  width: 40vw;
+  margin-left: 7vw;
+  border: 1px solid red;
+  
+}
+.right-recognized .second-img{
+  height: 43vh;
+  width: 25vw;
+  border: 1px solid red;
+}
+.get-started{
+  height: 90vh;
+  width: 100vw;
+  border: 1px solid red;
+  background-color: #F1FAFF;
+  margin-top: 10vh;
+  display: flex;
+  flex-direction: column;
+}
+.first-get-start{
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+  padding-top: 10vh;
+  
+}
+.first-get-start h1{
+  padding-left: 35vw;
+  font-size: 5vh;
+}
+.first-get-start h2{
+  padding-left: 30vw;
+  font-size: 3vh;
+  font-weight: 300;
+}
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+html {
+  font-size: 62.5%;
+}
+ a, li{
+  text-decoration: none;
+  list-style: none;
+ }
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+}
+
+.logoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.navLinks {
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:Georgia, 'Times New Roman', Times, serif
+}
+
+html {
+  font-size: 62.5%;
+}
+ a, li{
+  text-decoration: none;
+  list-style: none;
+ }
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  flex: 1;
+}
+
+.logoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.navLinks {
+  width: 100%;
+  height: 100%;
+  flex: 3;
+}
+
+.navLinksUl {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navLinksLi a{
+  font-size: clamp(1.8rem, 2vw, 2.2rem);
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #000000;
+  transition: color 0.3s ease-in-out;
+}
+
+.navLinks a:hover {
+  color: rgb(243, 98, 98);
+}
+.mobileMenuDiv {
+  display: none;
+  font-size: 1.8rem;
+  color: #000000;
+}
+
+@media (max-width: 768px){
+  .navLinks {
+    display: none;
+  }
+  .mobileMenuDiv {
+    display: block;
+  }
+}
+
+}
+
+.navLinksUl {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.navLinksLi a{
+  font-size: clamp(1.8rem, 2vw, 2.2rem);
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #000000;
+  transition: color 0.3s ease-in-out;
+}
+
+.navLinksLi a:hover {
+  color: rgb(243, 98, 98);
+}
+.mobileMenuDiv {
+  display: none;
+  font-size: 1.8rem;
+  color: #000000;
+}
+
+@media (max-width: 768px){
+  .navLinks {
+    display: none;
+  }
+  .mobileMenuDiv {
+    display: block;
+  }
+}
+
+
+
+
+<div class="recognized_by">
+          <div class="left-div">
+            <p>Recognized by TV9 Bangla &</p>
+            <p class="zee">Zee 24 Ghanta</p>
+          </div>
+          <div class="middle-div">
+            <span>|</span>
+          </div>
+          <div class="right-div">
+            <p>Awarded for Excellence in Job-Oriented Education and</p>
+            <p>High Paying IT Jobs Academy</p>
+          </div>
+</div>
